@@ -1,0 +1,119 @@
+/* -------- THEME GLOBAL -------- */
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --card-bg: #f4f4f4;
+  --card-hover: #e3e3e3;
+}
+
+body.dark {
+  --bg: #0d0d0d;
+  --text: #eeeeee;
+  --card-bg: #1a1a1a;
+  --card-hover: #252525;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* -------- HEADER -------- */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+}
+
+.theme-btn {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text);
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+  background: var(--card-hover);
+}
+
+/* -------- GALLERY -------- */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+/* -------- CARDS -------- */
+.card {
+  background: var(--card-bg);
+  width: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  padding-bottom: 20px;
+  transition: 0.3s;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: var(--card-hover);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px;
+}
+
+.card p {
+  margin: 15px;
+  opacity: 0.8;
+}
+
+/* -------- BUTTON IN CARD -------- */
+.btn {
+  margin-left: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #4b7cff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* -------- FADE ANIMATION -------- */
+.fade {
+  opacity: 0;
+  animation: fadeIn 0.9s forwards ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
